@@ -1,5 +1,7 @@
 <h3 align="left">Hi 👋! My name is Tarun Rawat and I'm a MERN Stack Developer from Uttarakhand, India.</h3>
 
+[![tarun-rwt.runs-on.dev](https://runs-on.dev/banner/tarun-rwt)](https://tarun-rwt.runs-on.dev)
+
 <hr/>
 
 <div align="center">
