@@ -21,7 +21,7 @@
   <rect x="40" y="10.5" width="760" height="3" rx="1.5" fill="url(#kiLine)" opacity="0.72"/>
   <g clip-path="url(#clipKi)">
     <rect x="-120" y="9" width="130" height="6" rx="3" fill="url(#kiPulse)" filter="url(#gKi)">
-      <animate attributeName="x" values="-120;840" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="-120;840" dur="5.2s" repeatCount="indefinite"/>
     </rect>
   </g>
   <g transform="translate(420, 12)">
