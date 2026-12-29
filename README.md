@@ -1,85 +1,36 @@
-<div align="center">
-  <img src="./assets/goku-kamehameha.gif" width="100%" alt="Animated Goku charging and firing a Kamehameha wave — Tarun Rawat" />
-</div>
+<img src="assets/header-goku.jpg" width="100%" alt="Tarun Rawat — Full-Stack Developer from the hills of Uttarakhand, featuring an illustrated Goku firing a Kamehameha wave across a twilight mountain ridge." />
 
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg">
+  <img src="assets/typing-light.svg" width="100%" alt="Namaste, I'm Tarun. Next.js, TypeScript & MERN stack, end to end. Shipping production apps at Technogetic. Turning coffee & ki into clean, scalable APIs.">
+</picture>
 
-<div align="center">
-  <img src="./assets/dbz-scouter.svg" width="100%" alt="Capsule Corp Scouter & Dragon Radar — Tarun Rawat, MERN Stack Developer from Uttarakhand, India, Power Level Over 9,000!" />
-</div>
+I'm a Full-Stack Developer from Uttarakhand, currently interning at **Technogetic** — building production features for **Astro Ansh Pandit** (`astropandit.com.in`) and a multi-tenant **Hospital Management System**. I work across **Next.js, TypeScript, MERN, and Laravel**, focused on REST APIs, OTP/JWT auth, RBAC, and clean responsive UIs.
 
-<br/>
+### My stack
 
-<div align="center">
-  <img src="./assets/kamehameha-divider.svg" width="100%" alt="Kamehameha energy beam divider with 4-star Dragon Ball" />
-</div>
+<img src="assets/stack.svg" width="100%" alt="Tech stack signboard. Languages: TypeScript, JavaScript, PHP, HTML5, CSS3, SCSS, SQL. Frontend: Next.js, React, Redux Toolkit, Tailwind, shadcn/ui, Axios. Backend & DB: Node.js, Express, Laravel, MongoDB, MySQL, Gemini API. Tools & Ship: Git, GitHub, WSL, Postman, Cloudinary, Render, Netlify. Concepts: REST APIs, MVC Architecture, JWT & OTP Auth, RBAC, Multi-Tenant Systems, SDLC, Responsive UI." />
 
-<h3 align="center">🔥 Fighting Arsenal &amp; Tech Stack</h3>
+### The road so far
 
-<div align="center">
-  <img src="https://img.shields.io/badge/JavaScript-070d1e?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-070d1e?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-070d1e?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-070d1e?style=for-the-badge&logo=next.js&logoColor=FFFFFF" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-070d1e?style=for-the-badge&logo=node.js&logoColor=5FA04E" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-070d1e?style=for-the-badge&logo=express&logoColor=FFFFFF" alt="Express" />
-  <br/>
-  <img src="https://img.shields.io/badge/Python-070d1e?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
-  <img src="https://img.shields.io/badge/MongoDB-070d1e?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/HTML5-070d1e?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-070d1e?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Git-070d1e?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/road-dark.gif">
+  <img src="assets/road-light.gif" width="100%" alt="Animated chibi Goku gliding on Flying Nimbus past four milestones: 2023 BCA at Kumaun University, 2025 MERN Student E-Library, 2026 Intern at Technogetic, now MCA at UOU focusing on Next.js and AI.">
+</picture>
 
-<br/>
+### Selected projects
 
-<div align="center">
-  <img src="./assets/kamehameha-divider.svg" width="100%" alt="Kamehameha energy beam divider with 4-star Dragon Ball" />
-</div>
+| Project | Stack | Highlights |
+| :--- | :--- | :--- |
+| **Custom E-Commerce Storefront** | `Next.js` · `TypeScript` · `Tailwind` · `shadcn/ui` | Responsive commercial storefront with reusable, accessible UI components & checkout flows |
+| **AI Interview Analyzer** | `React` · `Node.js` · `Express` · `MongoDB` · `Gemini API` | ATS-style resume scoring, strengths/weaknesses analysis & tailored interview questions from PDFs |
+| **[Student E-Library](https://github.com/tarun077-R/Student-E-Library)** | `React` · `Node.js` · `Express` · `MongoDB` · `Cloudinary` | Deployed digital library (Netlify & Render) with JWT, RBAC, PDF reader, filters & bookmarks |
+| **TaskFlow** | `Laravel` · `PHP` · `MySQL` · `Blade` · `Tailwind` | MVC project manager with Resource Controllers, Eloquent ORM, progress tracking & overdue alerts |
 
-<h3 align="center">⚡ Battle Stats &amp; Top Ki</h3>
+### Signs on the way
 
-<table align="center">
-  <tr>
-    <td valign="middle">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tarun077-R&theme=gruvbox" height="175" alt="Tarun Rawat's GitHub Stats" />
-    </td>
-    <td valign="middle">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tarun077-R&theme=gruvbox" height="175" alt="Tarun Rawat's Top Languages" />
-    </td>
-  </tr>
-</table>
+<img src="assets/quotes.svg" width="100%" alt="Train like Goku. Debug like Vegeta. Skip tests on Friday, summon Shenron on Saturday. Clean architecture beats brute force — even at Super Saiyan. Read the logs before powering up. Ship small. Scale past 9,000. Edge cases ahead — validate inputs, protect prod." />
 
-<br/>
+### Say hello
 
-<div align="center">
-  <img src="./assets/kamehameha-divider.svg" width="100%" alt="Kamehameha energy beam divider with 4-star Dragon Ball" />
-</div>
-
-<h3 align="center">🐉 Shenron Contribution Grid</h3>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tarun077-R/tarun077-R/snake-output/snake.svg" alt="Animated contribution snake in Kamehameha cyan and Dragon Ball gold" />
-</p>
-
-<br/>
-
-<h3 align="center">📡 Connect on the Dragon Radar</h3>
-
-<div align="center">
-  <a href="mailto:tarun.rawat@technogetic.com">
-    <img src="https://img.shields.io/badge/Gmail-FF8C00?style=for-the-badge&logo=gmail&logoColor=white" height="34" alt="Gmail" />
-  </a>&nbsp;
-  <a href="https://linkedin.com/in/tarun077-r" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="34" alt="LinkedIn" />
-  </a>&nbsp;
-  <a href="https://instagram.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-00B4FF?style=for-the-badge&logo=instagram&logoColor=white" height="34" alt="Instagram" />
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/dragon-balls-footer.svg" width="100%" alt="Glowing 7 Dragon Balls animation" />
-</div>
+[tarunrawat8350@gmail.com](mailto:tarunrawat8350@gmail.com) · [LinkedIn](https://linkedin.com/in/tarun077-r) · [GitHub](https://github.com/tarun077-R)
