@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="292" viewBox="0 0 840 292" fill="none">
+  <defs>
+    <linearGradient id="dbzBorder" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#00d4ff" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#e5e7eb" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="rowBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .cat { font-family: 'Segoe UI', Ubuntu, Arial, sans-serif; font-size: 11.5px; font-weight: 800; letter-spacing: 1.6px; }
+    .lbl { font-family: 'Segoe UI', Ubuntu, Arial, sans-serif; font-size: 12.5px; font-weight: 600; fill: #f1f5f9; }
+    .pill { fill: #0d1117; stroke: #30363d; stroke-width: 1; }
+    .badge { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; font-weight: 800; }
+    .tag { font-family: 'Segoe UI', Ubuntu, Arial, sans-serif; font-size: 12px; fill: #cbd5e1; font-weight: 500; }
+  </style>
+
+  <!-- Sleek Dragon Ball Z / Super glowing matrix panel (NO highway sign bolts!) -->
+  <rect x="2" y="2" width="836" height="288" rx="14" fill="url(#rowBg)" stroke="url(#dbzBorder)" stroke-width="1.6"/>
+
+  <!-- Row 1: LANGUAGES (Base Aura Amber) -->
+  <circle cx="30" cy="40" r="4" fill="#f59e0b"/>
+  <text x="44" y="44" class="cat" fill="#fbbf24">LANGUAGES</text>
+  <g transform="translate(178, 25)">
+    <rect x="0"   y="0" width="106" height="29" rx="6" class="pill"/><rect x="6" y="6" width="17" height="17" rx="3" fill="#3178C6"/><text x="14.5" y="18" text-anchor="middle" class="badge" fill="#fff">TS</text><text x="30" y="19" class="lbl">TypeScript</text>
+    <rect x="114" y="0" width="106" height="29" rx="6" class="pill"/><rect x="120" y="6" width="17" height="17" rx="3" fill="#F7DF1E"/><text x="128.5" y="18" text-anchor="middle" class="badge" fill="#111">JS</text><text x="144" y="19" class="lbl">JavaScript</text>
+    <rect x="228" y="0" width="68"  height="29" rx="6" class="pill"/><rect x="234" y="6" width="17" height="17" rx="3" fill="#777BB4"/><text x="242.5" y="18" text-anchor="middle" class="badge" fill="#fff">P</text><text x="257" y="19" class="lbl">PHP</text>
+    <rect x="304" y="0" width="84"  height="29" rx="6" class="pill"/><rect x="310" y="6" width="17" height="17" rx="3" fill="#E34F26"/><text x="318.5" y="18" text-anchor="middle" class="badge" fill="#fff">H</text><text x="333" y="19" class="lbl">HTML5</text>
+    <rect x="396" y="0" width="76"  height="29" rx="6" class="pill"/><rect x="402" y="6" width="17" height="17" rx="3" fill="#1572B6"/><text x="410.5" y="18" text-anchor="middle" class="badge" fill="#fff">C</text><text x="425" y="19" class="lbl">CSS3</text>
+    <rect x="480" y="0" width="78"  height="29" rx="6" class="pill"/><rect x="486" y="6" width="17" height="17" rx="3" fill="#CC6699"/><text x="494.5" y="18" text-anchor="middle" class="badge" fill="#fff">S</text><text x="509" y="19" class="lbl">SCSS</text>
+    <rect x="566" y="0" width="66"  height="29" rx="6" class="pill"/><rect x="572" y="6" width="17" height="17" rx="3" fill="#38BDF8"/><text x="580.5" y="18" text-anchor="middle" class="badge" fill="#0f172a">Q</text><text x="595" y="19" class="lbl">SQL</text>
+  </g>
+  <line x1="28" y1="70" x2="812" y2="70" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Row 2: FRONTEND (SSJ Blue Cyan) -->
+  <circle cx="30" cy="98" r="4" fill="#00d4ff"/>
+  <text x="44" y="102" class="cat" fill="#38bdf8">FRONTEND</text>
+  <g transform="translate(178, 83)">
+    <rect x="0"   y="0" width="90"  height="29" rx="6" class="pill"/><rect x="6" y="6" width="17" height="17" rx="3" fill="#f8fafc"/><text x="14.5" y="18" text-anchor="middle" class="badge" fill="#0f172a">N</text><text x="29" y="19" class="lbl">Next.js</text>
+    <rect x="98"  y="0" width="84"  height="29" rx="6" class="pill"/><rect x="104" y="6" width="17" height="17" rx="3" fill="#20232a"/><text x="112.5" y="18" text-anchor="middle" class="badge" fill="#61DAFB">R</text><text x="127" y="19" class="lbl">React</text>
+    <rect x="190" y="0" width="122" height="29" rx="6" class="pill"/><rect x="196" y="6" width="17" height="17" rx="3" fill="#764ABC"/><text x="204.5" y="18" text-anchor="middle" class="badge" fill="#fff">Rx</text><text x="219" y="19" class="lbl">Redux Toolkit</text>
+    <rect x="320" y="0" width="102" height="29" rx="6" class="pill"/><rect x="326" y="6" width="17" height="17" rx="3" fill="#06B6D4"/><text x="334.5" y="18" text-anchor="middle" class="badge" fill="#fff">Tw</text><text x="349" y="19" class="lbl">Tailwind</text>
+    <rect x="430" y="0" width="106" height="29" rx="6" class="pill"/><rect x="436" y="6" width="17" height="17" rx="3" fill="#f8fafc"/><text x="444.5" y="18" text-anchor="middle" class="badge" fill="#0f172a">ui</text><text x="459" y="19" class="lbl">shadcn/ui</text>
+    <rect x="544" y="0" width="76"  height="29" rx="6" class="pill"/><rect x="550" y="6" width="17" height="17" rx="3" fill="#5A29E4"/><text x="558.5" y="18" text-anchor="middle" class="badge" fill="#fff">Ax</text><text x="573" y="19" class="lbl">Axios</text>
+  </g>
+  <line x1="28" y1="128" x2="812" y2="128" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Row 3: BACKEND & AI (Rosé / Frieza Violet) -->
+  <circle cx="30" cy="156" r="4" fill="#a855f7"/>
+  <text x="44" y="160" class="cat" fill="#c084fc">BACKEND &amp; AI</text>
+  <g transform="translate(178, 141)">
+    <rect x="0"   y="0" width="96"  height="29" rx="6" class="pill"/><rect x="6" y="6" width="17" height="17" rx="3" fill="#339933"/><text x="14.5" y="18" text-anchor="middle" class="badge" fill="#fff">N</text><text x="29" y="19" class="lbl">Node.js</text>
+    <rect x="104" y="0" width="96"  height="29" rx="6" class="pill"/><rect x="110" y="6" width="17" height="17" rx="3" fill="#e2e8f0"/><text x="118.5" y="18" text-anchor="middle" class="badge" fill="#0f172a">Ex</text><text x="133" y="19" class="lbl">Express</text>
+    <rect x="208" y="0" width="94"  height="29" rx="6" class="pill"/><rect x="214" y="6" width="17" height="17" rx="3" fill="#FF2D20"/><text x="222.5" y="18" text-anchor="middle" class="badge" fill="#fff">L</text><text x="237" y="19" class="lbl">Laravel</text>
+    <rect x="310" y="0" width="108" height="29" rx="6" class="pill"/><rect x="316" y="6" width="17" height="17" rx="3" fill="#47A248"/><text x="324.5" y="18" text-anchor="middle" class="badge" fill="#fff">M</text><text x="339" y="19" class="lbl">MongoDB</text>
+    <rect x="426" y="0" width="92"  height="29" rx="6" class="pill"/><rect x="432" y="6" width="17" height="17" rx="3" fill="#4479A1"/><text x="440.5" y="18" text-anchor="middle" class="badge" fill="#fff">My</text><text x="455" y="19" class="lbl">MySQL</text>
+    <rect x="526" y="0" width="104" height="29" rx="6" class="pill"/><rect x="532" y="6" width="17" height="17" rx="3" fill="#8B5CF6"/><text x="540.5" y="18" text-anchor="middle" class="badge" fill="#fff">AI</text><text x="555" y="19" class="lbl">Gemini API</text>
+  </g>
+  <line x1="28" y1="186" x2="812" y2="186" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Row 4: TOOLS & DEPLOY (Cell Emerald) -->
+  <circle cx="30" cy="214" r="4" fill="#22c55e"/>
+  <text x="44" y="218" class="cat" fill="#4ade80">TOOLS &amp; SHIP</text>
+  <g transform="translate(178, 199)">
+    <rect x="0"   y="0" width="60"  height="29" rx="6" class="pill"/><rect x="6" y="6" width="17" height="17" rx="3" fill="#F05032"/><text x="14.5" y="18" text-anchor="middle" class="badge" fill="#fff">G</text><text x="29" y="19" class="lbl">Git</text>
+    <rect x="68"  y="0" width="84"  height="29" rx="6" class="pill"/><rect x="74" y="6" width="17" height="17" rx="3" fill="#f8fafc"/><text x="82.5" y="18" text-anchor="middle" class="badge" fill="#0f172a">GH</text><text x="97" y="19" class="lbl">GitHub</text>
+    <rect x="160" y="0" width="70"  height="29" rx="6" class="pill"/><rect x="166" y="6" width="17" height="17" rx="3" fill="#E95420"/><text x="174.5" y="18" text-anchor="middle" class="badge" fill="#fff">U</text><text x="189" y="19" class="lbl">WSL</text>
+    <rect x="238" y="0" width="96"  height="29" rx="6" class="pill"/><rect x="244" y="6" width="17" height="17" rx="3" fill="#FF6C37"/><text x="252.5" y="18" text-anchor="middle" class="badge" fill="#fff">PM</text><text x="267" y="19" class="lbl">Postman</text>
+    <rect x="342" y="0" width="108" height="29" rx="6" class="pill"/><rect x="348" y="6" width="17" height="17" rx="3" fill="#3448C5"/><text x="356.5" y="18" text-anchor="middle" class="badge" fill="#fff">CL</text><text x="371" y="19" class="lbl">Cloudinary</text>
+    <rect x="458" y="0" width="86"  height="29" rx="6" class="pill"/><rect x="464" y="6" width="17" height="17" rx="3" fill="#46E3B7"/><text x="472.5" y="18" text-anchor="middle" class="badge" fill="#0f172a">R</text><text x="487" y="19" class="lbl">Render</text>
+    <rect x="552" y="0" width="82"  height="29" rx="6" class="pill"/><rect x="558" y="6" width="17" height="17" rx="3" fill="#00C7B7"/><text x="566.5" y="18" text-anchor="middle" class="badge" fill="#0f172a">N</text><text x="581" y="19" class="lbl">Netlify</text>
+  </g>
+  <line x1="28" y1="244" x2="812" y2="244" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Row 5: CONCEPTS (Ultra Instinct Silver) -->
+  <circle cx="30" cy="267" r="4" fill="#e2e8f0"/>
+  <text x="44" y="271" class="cat" fill="#e2e8f0">TECHNIQUES</text>
+  <text x="178" y="271" class="tag">REST APIs  ·  MVC Architecture  ·  JWT &amp; OTP Auth  ·  RBAC  ·  Multi-Tenant Systems  ·  SDLC  ·  Responsive UI</text>
+</svg>

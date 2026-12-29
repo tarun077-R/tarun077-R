@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="72" viewBox="0 0 840 72" fill="none">
+  <defs>
+    <radialGradient id="db" cx="35%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#fff5b8"/>
+      <stop offset="42%" stop-color="#ffb31a"/>
+      <stop offset="88%" stop-color="#e66000"/>
+      <stop offset="100%" stop-color="#9e3200"/>
+    </radialGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <polygon id="rs" points="0,-3 0.82,-0.95 2.95,-0.95 1.24,0.36 1.85,2.42 0,1.16 -1.85,2.42 -1.24,0.36 -2.95,-0.95 -0.82,-0.95" fill="#c62828"/>
+  </defs>
+
+  <g transform="translate(180, 30)">
+    <circle r="17" fill="#ff9800" opacity="0.22" filter="url(#glow)"><animate attributeName="opacity" values="0.16;0.55;0.16" dur="2.8s" begin="0s" repeatCount="indefinite"/></circle>
+    <circle r="14.5" fill="url(#db)" stroke="#ffe082" stroke-width="0.9"/>
+    <ellipse cx="-4.6" cy="-5" rx="4.2" ry="2.2" fill="#fffde7" opacity="0.8" transform="rotate(-25 -4.6 -5)"/>
+    <use href="#rs" transform="scale(1.3)"/>
+  </g>
+  <g transform="translate(260, 26)">
+    <circle r="17" fill="#ff9800" opacity="0.22" filter="url(#glow)"><animate attributeName="opacity" values="0.16;0.55;0.16" dur="2.8s" begin="0.35s" repeatCount="indefinite"/></circle>
+    <circle r="14.5" fill="url(#db)" stroke="#ffe082" stroke-width="0.9"/>
+    <ellipse cx="-4.6" cy="-5" rx="4.2" ry="2.2" fill="#fffde7" opacity="0.8" transform="rotate(-25 -4.6 -5)"/>
+    <use href="#rs" x="-4.4" y="0" transform="scale(0.95)"/><use href="#rs" x="4.4" y="0" transform="scale(0.95)"/>
+  </g>
+  <g transform="translate(340, 23)">
+    <circle r="17" fill="#ff9800" opacity="0.22" filter="url(#glow)"><animate attributeName="opacity" values="0.16;0.55;0.16" dur="2.8s" begin="0.7s" repeatCount="indefinite"/></circle>
+    <circle r="14.5" fill="url(#db)" stroke="#ffe082" stroke-width="0.9"/>
+    <ellipse cx="-4.6" cy="-5" rx="4.2" ry="2.2" fill="#fffde7" opacity="0.8" transform="rotate(-25 -4.6 -5)"/>
+    <use href="#rs" x="0" y="-4.6" transform="scale(0.9)"/><use href="#rs" x="-4.8" y="3.8" transform="scale(0.9)"/><use href="#rs" x="4.8" y="3.8" transform="scale(0.9)"/>
+  </g>
+  <g transform="translate(420, 22)">
+    <circle r="21" fill="#ffae1a" opacity="0.35" filter="url(#glow)"><animate attributeName="r" values="18;24;18" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.7;0.25" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle r="16.5" fill="url(#db)" stroke="#fff3a1" stroke-width="1.2"/>
+    <ellipse cx="-5.2" cy="-5.8" rx="4.8" ry="2.6" fill="#fffde7" opacity="0.82" transform="rotate(-25 -5.2 -5.8)"/>
+    <use href="#rs" x="-4.8" y="-4.4" transform="scale(0.96)"/><use href="#rs" x="4.8" y="-4.4" transform="scale(0.96)"/><use href="#rs" x="-4.8" y="4.4" transform="scale(0.96)"/><use href="#rs" x="4.8" y="4.4" transform="scale(0.96)"/>
+  </g>
+  <g transform="translate(500, 23)">
+    <circle r="17" fill="#ff9800" opacity="0.22" filter="url(#glow)"><animate attributeName="opacity" values="0.16;0.55;0.16" dur="2.8s" begin="1.4s" repeatCount="indefinite"/></circle>
+    <circle r="14.5" fill="url(#db)" stroke="#ffe082" stroke-width="0.9"/>
+    <ellipse cx="-4.6" cy="-5" rx="4.2" ry="2.2" fill="#fffde7" opacity="0.8" transform="rotate(-25 -4.6 -5)"/>
+    <use href="#rs" x="0" y="-6.2" transform="scale(0.84)"/><use href="#rs" x="-6" y="-1.9" transform="scale(0.84)"/><use href="#rs" x="6" y="-1.9" transform="scale(0.84)"/><use href="#rs" x="-3.8" y="5" transform="scale(0.84)"/><use href="#rs" x="3.8" y="5" transform="scale(0.84)"/>
+  </g>
+  <g transform="translate(580, 26)">
+    <circle r="17" fill="#ff9800" opacity="0.22" filter="url(#glow)"><animate attributeName="opacity" values="0.16;0.55;0.16" dur="2.8s" begin="1.75s" repeatCount="indefinite"/></circle>
+    <circle r="14.5" fill="url(#db)" stroke="#ffe082" stroke-width="0.9"/>
+    <ellipse cx="-4.6" cy="-5" rx="4.2" ry="2.2" fill="#fffde7" opacity="0.8" transform="rotate(-25 -4.6 -5)"/>
+    <use href="#rs" x="0" y="-6.6" transform="scale(0.78)"/><use href="#rs" x="5.8" y="-3.3" transform="scale(0.78)"/><use href="#rs" x="5.8" y="3.3" transform="scale(0.78)"/><use href="#rs" x="0" y="6.6" transform="scale(0.78)"/><use href="#rs" x="-5.8" y="3.3" transform="scale(0.78)"/><use href="#rs" x="-5.8" y="-3.3" transform="scale(0.78)"/>
+  </g>
+  <g transform="translate(660, 30)">
+    <circle r="17" fill="#ff9800" opacity="0.22" filter="url(#glow)"><animate attributeName="opacity" values="0.16;0.55;0.16" dur="2.8s" begin="2.1s" repeatCount="indefinite"/></circle>
+    <circle r="14.5" fill="url(#db)" stroke="#ffe082" stroke-width="0.9"/>
+    <ellipse cx="-4.6" cy="-5" rx="4.2" ry="2.2" fill="#fffde7" opacity="0.8" transform="rotate(-25 -4.6 -5)"/>
+    <use href="#rs" x="0" y="0" transform="scale(0.74)"/><use href="#rs" x="0" y="-7" transform="scale(0.74)"/><use href="#rs" x="6" y="-3.5" transform="scale(0.74)"/><use href="#rs" x="6" y="3.5" transform="scale(0.74)"/><use href="#rs" x="0" y="7" transform="scale(0.74)"/><use href="#rs" x="-6" y="3.5" transform="scale(0.74)"/><use href="#rs" x="-6" y="-3.5" transform="scale(0.74)"/>
+  </g>
+  <text x="420" y="63" text-anchor="middle" font-family="'Segoe UI', Ubuntu, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2.2" fill="#f59e0b">
+    PUSH PAST YOUR LIMITS  ·  THE NEXT SAGA BEGINS WITH A COMMIT
+  </text>
+</svg>

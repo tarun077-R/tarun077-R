@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="24" viewBox="0 0 840 24" fill="none">
+  <defs>
+    <linearGradient id="kiLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00d4ff" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#f0fcff" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#f59e0b" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="kiPulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ffd54f" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clipKi"><rect x="40" y="0" width="760" height="24"/></clipPath>
+    <filter id="gKi" x="-20%" y="-200%" width="140%" height="500%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="40" y="10.5" width="760" height="3" rx="1.5" fill="url(#kiLine)" opacity="0.72"/>
+  <g clip-path="url(#clipKi)">
+    <rect x="-120" y="9" width="130" height="6" rx="3" fill="url(#kiPulse)" filter="url(#gKi)">
+      <animate attributeName="x" values="-120;840" dur="2.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g transform="translate(420, 12)">
+    <circle r="7.5" fill="#ff9800" stroke="#ffe082" stroke-width="1"/>
+    <ellipse cx="-2" cy="-2.4" rx="2" ry="1.1" fill="#fffde0" opacity="0.8"/>
+    <circle cx="-2.2" cy="-2.1" r="1.1" fill="#c62828"/>
+    <circle cx="2.2" cy="-2.1" r="1.1" fill="#c62828"/>
+    <circle cx="-2.2" cy="2.1" r="1.1" fill="#c62828"/>
+    <circle cx="2.2" cy="2.1" r="1.1" fill="#c62828"/>
+  </g>
+</svg>

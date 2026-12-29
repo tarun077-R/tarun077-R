@@ -1,36 +1,87 @@
-<img src="assets/header-goku.jpg" width="100%" alt="Tarun Rawat — Full-Stack Developer from the hills of Uttarakhand, featuring an illustrated Goku firing a Kamehameha wave across a twilight mountain ridge." />
+<div align="center">
+  <img src="assets/hero-aura.gif" width="100%" alt="Animated Goku and Vegeta powering up with escalating Super Saiyan and Super Saiyan Blue auras — Tarun Rawat, Full-Stack Developer" />
+</div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg">
-  <img src="assets/typing-light.svg" width="100%" alt="Namaste, I'm Tarun. Next.js, TypeScript & MERN stack, end to end. Shipping production apps at Technogetic. Turning coffee & ki into clean, scalable APIs.">
-</picture>
+<div align="center">
+  <img src="assets/ki-divider.svg" width="100%" alt="Dragon Ball ki energy divider" />
+</div>
 
-I'm a Full-Stack Developer from Uttarakhand, currently interning at **Technogetic** — building production features for **Astro Ansh Pandit** (`astropandit.com.in`) and a multi-tenant **Hospital Management System**. I work across **Next.js, TypeScript, MERN, and Laravel**, focused on REST APIs, OTP/JWT auth, RBAC, and clean responsive UIs.
+<p align="center">
+  <strong>Namaste, I'm Tarun Rawat</strong> — a Full-Stack Developer from Uttarakhand, currently interning at <strong>Technogetic</strong>, shipping production features for <strong>Astro Ansh Pandit</strong> (<code>astropandit.com.in</code>) and a multi-tenant <strong>Hospital Management System</strong>.<br/>
+  Focused on <strong>Next.js · TypeScript · MERN · Laravel</strong>, clean REST APIs, OTP/JWT auth, RBAC, and pushing every build past 9,000.
+</p>
 
-### My stack
+<br/>
 
-<img src="assets/stack.svg" width="100%" alt="Tech stack signboard. Languages: TypeScript, JavaScript, PHP, HTML5, CSS3, SCSS, SQL. Frontend: Next.js, React, Redux Toolkit, Tailwind, shadcn/ui, Axios. Backend & DB: Node.js, Express, Laravel, MongoDB, MySQL, Gemini API. Tools & Ship: Git, GitHub, WSL, Postman, Cloudinary, Render, Netlify. Concepts: REST APIs, MVC Architecture, JWT & OTP Auth, RBAC, Multi-Tenant Systems, SDLC, Responsive UI." />
+<h3 align="center">⚔️ The Evolution Saga — Battle, Win &amp; Transform</h3>
 
-### The road so far
+<div align="center">
+  <img src="assets/goku-story-saga.gif" width="100%" alt="Animated 4-stage Dragon Ball Z & Super evolution battle saga: Base Goku vs Vegeta evolves to Super Saiyan (BCA 2023), SSJ vs Perfect Cell evolves to SSJ Blue (MERN 2025), SSJ Blue vs Golden Frieza evolves to Ultra Instinct (Intern 2026), Ultra Instinct vs Goku Black Rosé (MCA Now)." />
+</div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/road-dark.gif">
-  <img src="assets/road-light.gif" width="100%" alt="Animated chibi Goku gliding on Flying Nimbus past four milestones: 2023 BCA at Kumaun University, 2025 MERN Student E-Library, 2026 Intern at Technogetic, now MCA at UOU focusing on Next.js and AI.">
-</picture>
+<br/>
 
-### Selected projects
+| Stage | Battle | Evolution | Career Milestone |
+| :---: | :--- | :--- | :--- |
+| **01** | Base Goku vs. **Vegeta** | **→ Super Saiyan** | **BCA (2023)** · Kumaun University — *Core Foundations Unlocked* |
+| **02** | SSJ Goku vs. **Perfect Cell** | **→ Super Saiyan Blue** | **MERN Stack (2025)** · Student E-Library — *Full-Stack Power Unlocked* |
+| **03** | SSB Goku vs. **Golden Frieza** | **→ Ultra Instinct** | **Intern (2026)** · Technogetic — *Production Apps & HMS Unlocked* |
+| **04** | UI Goku vs. **Goku Black Rosé** | **★ Mastered UI** | **MCA (Now)** · UOU — *Next.js, TypeScript & AI* |
 
-| Project | Stack | Highlights |
+<br/>
+
+<div align="center">
+  <img src="assets/ki-divider.svg" width="100%" alt="Dragon Ball ki energy divider" />
+</div>
+
+<h3 align="center">⚡ Z-Fighter Arsenal</h3>
+
+<div align="center">
+  <img src="assets/arsenal.svg" width="100%" alt="Tarun Rawat's tech stack: TypeScript, JavaScript, PHP, HTML5, CSS3, SCSS, SQL, Next.js, React, Redux Toolkit, Tailwind, shadcn/ui, Axios, Node.js, Express, Laravel, MongoDB, MySQL, Gemini API, Git, GitHub, WSL, Postman, Cloudinary, Render, Netlify." />
+</div>
+
+<br/>
+
+<h3 align="center">🏆 Completed Quests (Selected Projects)</h3>
+
+| Quest | Power Stack | Mission Brief |
 | :--- | :--- | :--- |
 | **Custom E-Commerce Storefront** | `Next.js` · `TypeScript` · `Tailwind` · `shadcn/ui` | Responsive commercial storefront with reusable, accessible UI components & checkout flows |
 | **AI Interview Analyzer** | `React` · `Node.js` · `Express` · `MongoDB` · `Gemini API` | ATS-style resume scoring, strengths/weaknesses analysis & tailored interview questions from PDFs |
 | **[Student E-Library](https://github.com/tarun077-R/Student-E-Library)** | `React` · `Node.js` · `Express` · `MongoDB` · `Cloudinary` | Deployed digital library (Netlify & Render) with JWT, RBAC, PDF reader, filters & bookmarks |
 | **TaskFlow** | `Laravel` · `PHP` · `MySQL` · `Blade` · `Tailwind` | MVC project manager with Resource Controllers, Eloquent ORM, progress tracking & overdue alerts |
 
-### Signs on the way
+<br/>
 
-<img src="assets/quotes.svg" width="100%" alt="Train like Goku. Debug like Vegeta. Skip tests on Friday, summon Shenron on Saturday. Clean architecture beats brute force — even at Super Saiyan. Read the logs before powering up. Ship small. Scale past 9,000. Edge cases ahead — validate inputs, protect prod." />
+<h3 align="center">📊 Scouter Readings</h3>
 
-### Say hello
+<table align="center">
+  <tr>
+    <td valign="middle">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tarun077-R&theme=gruvbox" height="170" alt="Tarun Rawat's GitHub Stats" />
+    </td>
+    <td valign="middle">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tarun077-R&theme=gruvbox" height="170" alt="Tarun Rawat's Top Languages" />
+    </td>
+  </tr>
+</table>
 
-[tarunrawat8350@gmail.com](mailto:tarunrawat8350@gmail.com) · [LinkedIn](https://linkedin.com/in/tarun077-r) · [GitHub](https://github.com/tarun077-R)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/tarun077-R/tarun077-R/snake-output/snake.svg" alt="Contribution snake" />
+</p>
+
+<div align="center">
+  <img src="assets/ki-divider.svg" width="100%" alt="Dragon Ball ki energy divider" />
+</div>
+
+<h3 align="center">📡 Connect</h3>
+
+<p align="center">
+  <a href="mailto:tarunrawat8350@gmail.com"><strong>tarunrawat8350@gmail.com</strong></a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/tarun077-r"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/tarun077-R"><strong>GitHub</strong></a>
+</p>
+
+<div align="center">
+  <img src="assets/dragon-balls.svg" width="100%" alt="Glowing 7 Dragon Balls footer animation" />
+</div>
