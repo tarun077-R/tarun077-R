@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="82" viewBox="0 0 800 82" fill="none">
+  <defs>
+    <radialGradient id="db" cx="35%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#fff5b8"/>
+      <stop offset="40%" stop-color="#ffb31a"/>
+      <stop offset="88%" stop-color="#e66000"/>
+      <stop offset="100%" stop-color="#9e3200"/>
+    </radialGradient>
+    <filter id="auraglow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <polygon id="rstar" points="0,-3.1 0.85,-1.0 3.05,-1.0 1.28,0.38 1.92,2.5 0,1.2 -1.92,2.5 -1.28,0.38 -3.05,-1.0 -0.85,-1.0" fill="#c62828"/>
+  </defs>
+
+  <!-- Subtle glowing energy arc behind the 7 Dragon Balls -->
+  <path d="M120,42 Q400,6 680,42" stroke="#ffae1a" stroke-opacity="0.28" stroke-width="2" stroke-dasharray="6 8" fill="none">
+    <animate attributeName="stroke-dashoffset" values="0;-28" dur="3s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- 1-Star Dragon Ball -->
+  <g transform="translate(148, 38)">
+    <circle r="19" fill="#ff9800" opacity="0.22" filter="url(#auraglow)">
+      <animate attributeName="opacity" values="0.16;0.52;0.16" dur="2.8s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="17" fill="url(#db)" stroke="#ffe082" stroke-width="1"/>
+    <ellipse cx="-5.5" cy="-6" rx="5" ry="2.8" fill="#fffde7" opacity="0.78" transform="rotate(-25 -5.5 -6)"/>
+    <use href="#rstar" transform="scale(1.45)"/>
+  </g>
+
+  <!-- 2-Star Dragon Ball -->
+  <g transform="translate(232, 30)">
+    <circle r="19" fill="#ff9800" opacity="0.22" filter="url(#auraglow)">
+      <animate attributeName="opacity" values="0.16;0.52;0.16" dur="2.8s" begin="0.35s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="17" fill="url(#db)" stroke="#ffe082" stroke-width="1"/>
+    <ellipse cx="-5.5" cy="-6" rx="5" ry="2.8" fill="#fffde7" opacity="0.78" transform="rotate(-25 -5.5 -6)"/>
+    <use href="#rstar" x="-4.8" y="0" transform="scale(1.08)"/>
+    <use href="#rstar" x="4.8" y="0" transform="scale(1.08)"/>
+  </g>
+
+  <!-- 3-Star Dragon Ball -->
+  <g transform="translate(316, 25)">
+    <circle r="19" fill="#ff9800" opacity="0.22" filter="url(#auraglow)">
+      <animate attributeName="opacity" values="0.16;0.52;0.16" dur="2.8s" begin="0.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="17" fill="url(#db)" stroke="#ffe082" stroke-width="1"/>
+    <ellipse cx="-5.5" cy="-6" rx="5" ry="2.8" fill="#fffde7" opacity="0.78" transform="rotate(-25 -5.5 -6)"/>
+    <use href="#rstar" x="0" y="-5.2"/>
+    <use href="#rstar" x="-5.4" y="4.2"/>
+    <use href="#rstar" x="5.4" y="4.2"/>
+  </g>
+
+  <!-- 4-Star Dragon Ball (Center - Iconic!) -->
+  <g transform="translate(400, 23)">
+    <circle r="23" fill="#ffae1a" opacity="0.35" filter="url(#auraglow)">
+      <animate attributeName="r" values="20;26;20" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.24;0.68;0.24" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="19" fill="url(#db)" stroke="#fff3a1" stroke-width="1.4"/>
+    <ellipse cx="-6.2" cy="-6.8" rx="5.6" ry="3.2" fill="#fffde7" opacity="0.82" transform="rotate(-25 -6.2 -6.8)"/>
+    <use href="#rstar" x="-5.4" y="-5.0" transform="scale(1.08)"/>
+    <use href="#rstar" x="5.4" y="-5.0" transform="scale(1.08)"/>
+    <use href="#rstar" x="-5.4" y="5.0" transform="scale(1.08)"/>
+    <use href="#rstar" x="5.4" y="5.0" transform="scale(1.08)"/>
+  </g>
+
+  <!-- 5-Star Dragon Ball -->
+  <g transform="translate(484, 25)">
+    <circle r="19" fill="#ff9800" opacity="0.22" filter="url(#auraglow)">
+      <animate attributeName="opacity" values="0.16;0.52;0.16" dur="2.8s" begin="1.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="17" fill="url(#db)" stroke="#ffe082" stroke-width="1"/>
+    <ellipse cx="-5.5" cy="-6" rx="5" ry="2.8" fill="#fffde7" opacity="0.78" transform="rotate(-25 -5.5 -6)"/>
+    <use href="#rstar" x="0" y="-7.2" transform="scale(0.95)"/>
+    <use href="#rstar" x="-6.8" y="-2.2" transform="scale(0.95)"/>
+    <use href="#rstar" x="6.8" y="-2.2" transform="scale(0.95)"/>
+    <use href="#rstar" x="-4.3" y="5.8" transform="scale(0.95)"/>
+    <use href="#rstar" x="4.3" y="5.8" transform="scale(0.95)"/>
+  </g>
+
+  <!-- 6-Star Dragon Ball -->
+  <g transform="translate(568, 30)">
+    <circle r="19" fill="#ff9800" opacity="0.22" filter="url(#auraglow)">
+      <animate attributeName="opacity" values="0.16;0.52;0.16" dur="2.8s" begin="1.75s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="17" fill="url(#db)" stroke="#ffe082" stroke-width="1"/>
+    <ellipse cx="-5.5" cy="-6" rx="5" ry="2.8" fill="#fffde7" opacity="0.78" transform="rotate(-25 -5.5 -6)"/>
+    <use href="#rstar" x="0" y="-7.8" transform="scale(0.88)"/>
+    <use href="#rstar" x="6.8" y="-3.9" transform="scale(0.88)"/>
+    <use href="#rstar" x="6.8" y="3.9" transform="scale(0.88)"/>
+    <use href="#rstar" x="0" y="7.8" transform="scale(0.88)"/>
+    <use href="#rstar" x="-6.8" y="3.9" transform="scale(0.88)"/>
+    <use href="#rstar" x="-6.8" y="-3.9" transform="scale(0.88)"/>
+  </g>
+
+  <!-- 7-Star Dragon Ball -->
+  <g transform="translate(652, 38)">
+    <circle r="19" fill="#ff9800" opacity="0.22" filter="url(#auraglow)">
+      <animate attributeName="opacity" values="0.16;0.52;0.16" dur="2.8s" begin="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="17" fill="url(#db)" stroke="#ffe082" stroke-width="1"/>
+    <ellipse cx="-5.5" cy="-6" rx="5" ry="2.8" fill="#fffde7" opacity="0.78" transform="rotate(-25 -5.5 -6)"/>
+    <use href="#rstar" x="0" y="0" transform="scale(0.85)"/>
+    <use href="#rstar" x="0" y="-8.2" transform="scale(0.85)"/>
+    <use href="#rstar" x="7.1" y="-4.1" transform="scale(0.85)"/>
+    <use href="#rstar" x="7.1" y="4.1" transform="scale(0.85)"/>
+    <use href="#rstar" x="0" y="8.2" transform="scale(0.85)"/>
+    <use href="#rstar" x="-7.1" y="4.1" transform="scale(0.85)"/>
+    <use href="#rstar" x="-7.1" y="-4.1" transform="scale(0.85)"/>
+  </g>
+
+  <!-- Caption -->
+  <text x="400" y="72" text-anchor="middle" font-family="'Segoe UI', Ubuntu, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#f59e0b">
+    ★  ALWAYS TRAINING  •  NEVER GIVING UP  •  PUSHING BEYOND LIMITS  ★
+  </text>
+</svg>
