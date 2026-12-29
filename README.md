@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero-aura.gif" width="100%" alt="Animated Goku and Vegeta powering up with escalating Super Saiyan and Super Saiyan Blue auras — Tarun Rawat, Full-Stack Developer" />
+  <img src="assets/hero-tractor.gif" width="100%" alt="Animated smiling Goku slowly driving his tractor across the Uttarakhand Himalayan mountains — Tarun Rawat, Full-Stack Developer" />
 </div>
 
 <div align="center">
