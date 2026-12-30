@@ -74,13 +74,28 @@
   <img src="assets/ki-divider.svg" width="100%" alt="Dragon Ball ki energy divider" />
 </div>
 
-<h3 align="center">📡 Connect</h3>
+<h3 align="center">
+  <img src="assets/dragonball-icon.svg" width="22" align="absmiddle" alt="Dragon Ball" />&nbsp; Connect &nbsp;<img src="assets/dragonball-icon.svg" width="22" align="absmiddle" alt="Dragon Ball" />
+</h3>
 
-<p align="center">
-  <a href="mailto:tarunrawat8350@gmail.com"><strong>tarunrawat8350@gmail.com</strong></a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/tarun077-r"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/tarun077-R"><strong>GitHub</strong></a>
-</p>
+<table align="center" width="100%">
+  <tr>
+    <td align="center" valign="middle" width="68%">
+      <a href="mailto:tarunrawat8350@gmail.com">
+        <img src="assets/connect-gmail.png" width="128" alt="Gmail — Laughing Goku" />
+      </a>&nbsp;&nbsp;&nbsp;
+      <a href="https://linkedin.com/in/tarun077-r" target="_blank">
+        <img src="assets/connect-linkedin.png" width="128" alt="LinkedIn — Laughing Vegeta" />
+      </a>&nbsp;&nbsp;&nbsp;
+      <a href="https://instagram.com/" target="_blank">
+        <img src="assets/connect-insta.png" width="128" alt="Instagram — Laughing Krillin" />
+      </a>
+    </td>
+    <td align="right" valign="bottom" width="32%">
+      <img src="assets/goku-wave-hi.gif" width="210" alt="Animated smiling Goku waving Hiii!" />
+    </td>
+  </tr>
+</table>
 
 <div align="center">
   <img src="assets/dragon-balls.svg" width="100%" alt="Glowing 7 Dragon Balls footer animation" />
