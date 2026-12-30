@@ -11,7 +11,9 @@
   Focused on <strong>Next.js · TypeScript · MERN · Laravel</strong>, clean REST APIs, OTP/JWT auth, RBAC, and pushing every build past 9,000.
 </p>
 
-<br/>
+<div align="center">
+  <img src="assets/dbz-logo.png" width="240" alt="Dragon Ball Z" />
+</div>
 
 <h3 align="center">⚔️ The Evolution Saga — Battle, Win &amp; Transform</h3>
 
